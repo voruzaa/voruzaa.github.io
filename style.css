@@ -116,7 +116,7 @@ body {
 .things li::before {
   position: absolute;
   left: -2ch;
-  content: "♥";
+  content: "♡";
 }
 
 .social-link {
